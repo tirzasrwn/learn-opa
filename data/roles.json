@@ -1,0 +1,19 @@
+{
+    "roles": [
+        {
+            "name": "admin",
+            "users": ["alice", "bob"],
+            "permissions": ["read", "write", "delete"]
+        },
+        {
+            "name": "viewer",
+            "users": ["charlie", "dave"],
+            "permissions": ["read"]
+        },
+        {
+            "name": "editor",
+            "users": ["eve"],
+            "permissions": ["read", "write"]
+        }
+    ]
+}
